@@ -1,0 +1,46 @@
+Shown commands are related with roleplay.
+
+### /flip
+**Usage:** `/flip`
+<br> **Permission:** `NONE`
+<br> Flips a coin. Result is sent in OOC chat to all players in area.
+
+### /roll
+**Usage:** `/roll [faces] [dices]`
+<br> **Permission:** `NONE`
+<br> Rolls a dice. Result are sent in OOC chat to all players in area.
+
+### /rollp
+**Usage:** `/rollp [faces] [dices]`
+<br> **Permission:** `NONE`
+<br> Rolls a dice. Result are sent in OOC only to the player who used the command. // Кинуть кубик. Результат отправляется в ООС только игроку, который использовал команду.
+
+### /timer
+**Usage:** `/timer [<timer>] [<hh>:<mm>:<ss>|start|pause OR stop|hide OR unset]`
+<br> **Permission:** `CM`
+<br> Get or set timer. First argument is timer [0-4, where '0' is global timer, and '1-3' are timers in areas.]. The second argument can be used to set the timer time, start, stop or finish work, hide or reset the timer.
+
+### /subtheme
+**Usage:** `/subtheme <name>`
+<br> **Permission:** `CM`
+<br> Change the subtheme for all players in area.
+
+### /notecard
+**Usage:** `/notecard <message>`
+<br> **Permission:** `NONE`
+<br> Write something down in a notebook. No one sees the entry in the notebook until the CM opens all the entries in the room.
+
+### /notecard_reveal 
+<br> **Usage:** `/notecard_reveal`
+<br> **Permission:** `CM`
+<br> Reveal all entries in notebooks in area. 
+
+### /notecard_clear
+<br> **Usage:** `/notecard_clear`
+<br> **Permission:** `NONE`
+<br> Clear your notebook. 
+
+### /8ball
+**Usage:** `/8ball <вопрос>`
+<br> **Permission:** `NONE`
+<br> Ask the magic ball a question!
