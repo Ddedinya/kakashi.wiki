@@ -1,5 +1,5 @@
 * [Home](https://github.com/Ddedinya/kakashi/wiki)
-* [(ENG) Install and running](https://github.com/Ddedinya/kakashi/wiki/(ENG) Installation)
+* [(ENG) Install and running](https://github.com/Ddedinya/kakashi/wiki/(ENG)%20Installation)
 * [(ENG) Configuration](https://github.com/Ddedinya/kakashi/wiki/(ENG) Configuration)
 * [(ENG) Chill Mod, automod and WUSO](https://github.com/Ddedinya/kakashi/wiki/(ENG) Chill-Mod-And-Automoderator)
 * [(ENG) Commands](https://github.com/Ddedinya/kakashi/wiki/(ENG) Commands)
