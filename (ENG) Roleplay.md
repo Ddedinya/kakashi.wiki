@@ -41,6 +41,11 @@ Shown commands are related with roleplay.
 <br> Clear your notebook. 
 
 ### /8ball
-**Usage:** `/8ball <вопрос>`
+**Usage:** `/8ball <question>`
 <br> **Permission:** `NONE`
 <br> Ask the magic ball a question!
+
+### /vote
+**Usage:** `/vote [uid]`
+<br> **Permission:** `NONE`
+<br> Start/end forced voting or vote for a "candidate". To start/end voting, you need to use the command without arguments (you need the permission `CM`). To vote for a "candidate", you need to specify his UID.

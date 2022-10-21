@@ -152,19 +152,19 @@ Permissions are needed for accessing comands. In this wiki there all comands and
    
 ### Areas
 You can add various areas in config/areas.ini
-- **[id:name]**
-   - Area ID and it`s name. Areas are ordered basing on their ID number. List starts from 0, and zero area - area, that only connected players will enter.
+- **[id:hub id:name]**
+   - Area ID, ID of the hub to which the room belongs, and area name. Areas are ordered basing on their ID number. List starts from 0, and zero area - area, that only connected players will enter.
 - **background**
    - Area background. The name must match the one you need in the client, otherwise there will be a void instead of the background.
    - Standard value: `gs4`
 - **protected_area**
-   - Defines, will it be possible to take the CM place in the room or not.
+   - Defines, will it be possible to take the CM hub in the area or not.
    - Standard value: `false`
 - **iniswap_allowed**
    - Defines, will it be possible to use iniswaps in area or not.
    - Standard value: `true`
 - **bg_locked**
-   - Defines, can everyone can change the background in the room or only CMs can do it.
+   - Defines, can everyone can change the background in the area or only CMs can do it.
    - Standard value: `false`
 - **evidence_mod**
    - Evidence mode in area. There are several modes:
@@ -210,6 +210,20 @@ You can add various areas in config/areas.ini
 - **change_status**
    - Defines, can players change status in area or not.
    - Standard value: `false`
+
+### Hubs
+You can add hubs in config/hubs.ini.
+- **[id:name]**
+   - Hub ID and it`s name. Hubs are ordered basing on their ID number. List starts from 0.
+- **protected_hub**
+   - Defines, will it be possible to take the GM role in the hub or not.
+   - Standard value: `false`
+- **hide_playercount**
+   - Defines, whether the players count in the hub will be hidden or not.
+   - Standard value: `false`
+- **lock_status**
+   - Defines, whether the hub will be opened, muted or closed.
+   - Standard value: `FREE`
    
 ### Adding custom content
 Initially, kakashi was configured to work with vanilla client. If you need to configure server with custom content you need to redact relevant configuration files. 
