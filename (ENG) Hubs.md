@@ -54,3 +54,8 @@ Shown commands are related with hubs.
 **Usage:** `/hub_uninvite <id>`
 <br> **Permission:** `GM`
 <br> Uninvite the specified client in hub.
+
+### /hub_protected
+**Usage:** `/hub_protected`
+<br> **Permission:** `MODCHAT`
+<br>  Allow/forbid gaining GM status in current hub.

@@ -46,11 +46,16 @@
 <br> Разблокировать/размутить хаб.
 
 ### /hub_invite
-**Usage:** `/hub_invite <id>`
-<br> **Permission:** `GM`
+**Использование:** `/hub_invite <id>`
+<br> **Право:** `GM`
 <br> Пригласить указанного клиента в хаб.
 
 ### /hub_uninvite
-**Usage:** `/hub_uninvite <id>`
-<br> **Permission:** `GM`
+**Использование:** `/hub_uninvite <id>`
+<br> **Право:** `GM`
 <br> Выгнать указанного клиента из хаба.
+
+### /hub_protected
+**Использование:** `/hub_protected`
+<br> **Право:** `MODCHAT`
+<br> Разрешить/запретить возможность получать статус GM'а в хабе.

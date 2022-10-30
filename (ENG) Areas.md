@@ -43,6 +43,11 @@ Shown commands are related to areas management.
 ### /getareas
 **Usage:** `/getareas`
 <br> **Permission:** `NONE`
+<br> Get a list about all players in all areas in hub.
+
+### /getareas
+**Usage:** `/getareas`
+<br> **Permission:** `NONE`
 <br> Get a list about all players in all areas.
 
 ### /getarea
