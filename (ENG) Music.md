@@ -29,3 +29,25 @@ These commands are related to music.
 **Usage:** `/togglemusic`
 <br> **Permissions:** `CM`
 <br> Toggles whether music is allowed to be played in the area. CM users can still play music normally.
+
+### /playggl ⭐
+**Usage:** `/playggl <file ID>`
+<br> **Permissions:** `NONE`
+<br> Plays an audio file from Google Drive.
+
+### /playggl_once ⭐
+**Usage:** `/playggl_once <file ID>`
+<br> **Permissions:** `NONE`
+<br> Plays an audio file from Google Drive once.
+
+### /playggl_hub ⭐
+**Usage:** `/playggl_hub <file ID>`
+<br> **Permissions:** `GM`
+<br> Plays an audio file from Google Drive in all areas of hub.
+
+### /playggl_once_hub ⭐
+**Usage:** `/playggl_once_hub <file ID>`
+<br> **Permissions:** `GM`
+<br> Plays an audio file from Google Drive in all areas of hub once.
+
+⭐ - To get the file id, share the file with everyone and copy the link. File id is in the middle of the link - https://drive.google.com/file/d/[FILE ID]/view?usp=sharing

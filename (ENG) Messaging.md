@@ -109,3 +109,8 @@ Shown commands are related somehow to messages.
 **Usage:** `/sneak`
 <br> **Permission:** `NONE`
 <br> Turn on/off sending messages, when you move around the rooms or disconnect from the server.
+
+### /g_hub
+**Usage:** `/g_hub <сообщение>`
+<br> **Permission:** `NONE`
+<br> Send a global OOS chat message that will be visible to players located in the same hub as the sender.
