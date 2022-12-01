@@ -1,7 +1,7 @@
 * [Home](https://github.com/Ddedinya/kakashi/wiki)
 * [(ENG) Install and running](https://github.com/Ddedinya/kakashi/wiki/(ENG)%20Installation)
 * [(ENG) Configuration](https://github.com/Ddedinya/kakashi/wiki/(ENG)%20Configuration)
-* [(ENG) Chill Mod, automod and WUSO](https://github.com/Ddedinya/kakashi/wiki/(ENG)-Chill-Mod,-Automod,-and-WUSO)
+* [(ENG) Chill Mod, automod and WUSO](https://github.com/Ddedinya/kakashi/wiki/(ENG)-Chill-Mod,-Automod-and-WUSO)
 * [(ENG) Commands](https://github.com/Ddedinya/kakashi/wiki/(ENG)%20Commands)
    * [(ENG) Authentication](https://github.com/Ddedinya/kakashi/wiki/(ENG)%20Authentication)
    * [(ENG) Areas](https://github.com/Ddedinya/kakashi/wiki/(ENG)%20Areas)
