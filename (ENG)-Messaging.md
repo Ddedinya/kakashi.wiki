@@ -111,6 +111,6 @@ Shown commands are related somehow to messages.
 <br> Turn on/off sending messages, when you move around the rooms or disconnect from the server.
 
 ### /g_hub
-**Usage:** `/g_hub <сообщение>`
+**Usage:** `/g_hub <message>`
 <br> **Permission:** `NONE`
-<br> Send a global OOS chat message that will be visible to players located in the same hub as the sender.
+<br> Send a global OOC chat message that will be visible to players located in the same hub as the sender.
