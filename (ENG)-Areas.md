@@ -122,7 +122,7 @@ Shown commands are related to areas management.
 ### /toggleautomod
 **Usage:** `/toggleautomod`
 <br> **Permission:** `CM`
-<br>  Turn on/off automodetator in current area.
+<br>  Turn on/off Automod in current area.
 
 ### /togglefloodguard
 **Usage:** `/togglefloodguard`
