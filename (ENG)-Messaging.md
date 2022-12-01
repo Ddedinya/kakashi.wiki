@@ -78,7 +78,7 @@ Shown commands are related somehow to messages.
 ### /afk
 **Usage:** `/afk`
 <br> **Permission:** `NONE`
-<br> Be in AFK.
+<br> Show that you are AFK.
 
 ### /mutepm
 **Usage:** `/mutepm`
