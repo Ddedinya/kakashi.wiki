@@ -18,7 +18,7 @@ These commands are related to music.
 ### /unblockdj
 <br> **Usage:** `/unblockdj <uid>`
 <br> **Permissions:** `MUTE`
-<br> Restores a client's DJ controls.
+<br> Restores target client's ability to change music.
 
 ### /currentmusic
 **Usage:** `/currentmusic`
