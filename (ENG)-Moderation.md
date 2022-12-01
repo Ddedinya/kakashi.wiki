@@ -143,3 +143,8 @@ Shown commands are related with moderation on server.
 **Usage:** `/removewuso <uid>`
 <br> **Permission:** `WUSO`
 <br> Remove mute from WUSO from specific player.
+
+### /kickphantoms
+**Usage:** `/kickphantoms`
+<br> **Permission:** `NONE`
+<br> Kick other your clients.
