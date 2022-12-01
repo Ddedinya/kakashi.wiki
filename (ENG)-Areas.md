@@ -18,7 +18,7 @@ Shown commands are related to areas management.
 ### /uninvite
 **Usage:** `/uninvite <uid>`
 <br> **Permission:** `CM`
-<br> Kick selected player from area, forbidding him to write in IC if area locked/muted.
+<br> Uninvite selected player from area, forbidding him to write in IC if area locked/muted.
 
 ### /area_lock
 <br> **Usage:** `/area_lock`
