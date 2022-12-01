@@ -8,7 +8,7 @@ Shown commands are related to areas management.
 ### /uncm
 **Usage:** `/uncm [uid]`
 <br> **Permission:** `CM`
-<br> Remove CM status from yourself. If user with `UNCM` access mentions player UID his CM status will be removed too.
+<br> Remove CM status from yourself. If user with `UNCM` permission access mentions player UID his CM status will be removed too.
 
 ### /invite
 **Usage:** `/invite <uid>`
