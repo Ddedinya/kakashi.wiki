@@ -30,6 +30,31 @@ These commands are related to music.
 <br> **Permissions:** `CM`
 <br> Toggles whether music is allowed to be played in the area. CM users can still play music normally.
 
+### /addsong
+**Usage:** `/addsong <uid>`
+<br> **Permissions:** `CM`
+<br> Adds a song to the area custom musiclist.
+
+### /addcategory
+**Usage:** `/addcategory <category name>`
+<br> **Permissions:** `CM`
+<br> Adds a category to the area custom musiclist.
+
+### /removeentry
+**Usage:** `/removeentry <URL or category name>`
+<br> **Permissions:** `CM`
+<br> Removes an entry from the area custom musiclist.
+
+### /toggleroot
+**Usage:** `/toggleroot`
+<br> **Permissions:** `CM`
+<br> Hide/show root musiclist in area custom musiclist.
+
+### /clearcustom
+**Usage:** `/clearcustom`
+<br> **Permissions:** `CM`
+<br> Removes all custom songs from the area custom musiclist.
+
 ### /playggl ⭐
 **Usage:** `/playggl <file ID>`
 <br> **Permissions:** `NONE`
