@@ -13,12 +13,12 @@ Shown commands are related to areas management.
 ### /invite
 **Usage:** `/invite <uid>`
 <br> **Permission:** `CM`
-<br> Invite selected player in area, letting him access to write in IC if area closed/muted.
+<br> Invite selected player in area, letting him access to write in IC if area locked/muted.
 
 ### /uninvite
 **Usage:** `/uninvite <uid>`
 <br> **Permission:** `CM`
-<br> Kick selected player from area, forbidding him to write in IC if room locked/muted.
+<br> Kick selected player from area, forbidding him to write in IC if area locked/muted.
 
 ### /area_lock
 <br> **Usage:** `/area_lock`
