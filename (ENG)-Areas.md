@@ -38,7 +38,7 @@ Shown commands are related to areas management.
 ### /area_unlock 
 **Usage:** `/area_unlock`
 <br> **Permission:** `CM`
-<br> Unlock/unmute room.
+<br> Unlock/unmute area.
 
 ### /getareas
 **Usage:** `/getareas`
