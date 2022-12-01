@@ -21,29 +21,29 @@ Shown commands are related with hubs.
 <br> Hide/show the players count in the hub.
 
 ### /hub_rename
-**Usage:** `/hub_rename <новое название>`
+**Usage:** `/hub_rename <new name>`
 <br> **Permission:** `GM`
 <br> Rename current hub.
 
 ### /hub_listening
 **Usage:** `/hub_listening`
 <br> **Permission:** `GM`
-<br> Receive/Do not receive messages from all rooms of the hub.
+<br> Receive/Do not receive messages from all areas of the hub.
 
 ### /hub_spectate
 **Usage:** `/hub_spectate`
 <br> **Permission:** `GM`
-<br> Mute the hub, i.e. prohibit uninvited players from writing to IC chat in all areas of the hub.
+<br> Mute the hub, prohibit uninvited players from writing to IC chat in all areas of the hub.
 
 ### /hub_lock
 **Usage:** `/hub_lock`
 <br> **Permission:** `GM`
-<br> Close the hub. Only invited players can enter it.
+<br> Lock the hub. Only invited players can enter it.
 
 ### /hub_unlock
 **Usage:** `/hub_unlock`
 <br> **Permission:** `GM`
-<br> Unlock/unmute хаб.
+<br> Unlock/unmute hub.
 
 ### /hub_invite
 **Usage:** `/hub_invite <id>`
