@@ -2,13 +2,13 @@ After you`re done with kakashi installation, you can setup server. The main conf
 
 Also, you can setup webhooks in config/discord.ini.
 
-Parameters, which are should be changed before first server start are marked with ⭐.
+Parameters, which are should be changed before start a server are marked with ⭐.
 
 ### Options
 - **max_players**
    - Defines the maximum number of players, which can be kept at the same time on server.
 - **port**
-   - Port of your server, through which the connection with the client will go. The port itself must be open.
+   - Port of your server, through which the connection with the client will go. The port itself must be forwarded.
 - ⭐ **server_description**
    - Description of your server. To make cyrillic characters work you must convert text, so that the Cyrillic alphabet is converted as follows: `\x414\x43e\x431\`.
 - ⭐ **server_name**
@@ -18,7 +18,7 @@ Parameters, which are should be changed before first server start are marked wit
 - **webao_enable**
    - Defines, if players, which are using webAO, can connect to the server.
 - **webao_port**
-   - Port of your server, through which the connection with the webAO will go. The port itself must be open.
+   - Port of your server, through which the connection with the webAO will go. The port itself must be forwarded.
 - **auth**
    - The level of authentication on server. Values of this parameter - `simple` and `advanced`. It`s not recommended to change value of this parameter in config, better change it with /changeauth command.
 - ⭐ **modpass**
@@ -26,11 +26,11 @@ Parameters, which are should be changed before first server start are marked wit
 - **logbuffer**
    - Number of messages from logs, which will be kept constantly in buffer. Buffer is not cleared when the limit is reached. Instead, old messages are being deleted when there`re the new ones.
 - **logging**
-   - Type of logging on server. Values of this parameter - `modcall` and `full`. If `modcall` used - logs will be only wrote after modcall, and if `full` logs will be written constantly.
+   - Type of logging on server. Values of this parameter - `modcall`, `full` and `fullarea`. With the value "modcall" logs are written only after using the modcall, with the value "full" logs are written constantly to one file, and with the value "fullarea" logs are written constantly to different files and distributed across the area in which the action occurred.
 - **maximum_statements**
    - Maximum amount of messages, which can contain recorded testimony.
 - **multiclient_limit**
-   - Maximum amount of connections from one IP-adress.
+   - Maximum amount of connections from one IP-address.
 - **maximum_characters**
    - Maximum amount of characters, which can be used in one IC/OOC message in chat.
 - **maximum_characters_chillmod**
@@ -40,13 +40,13 @@ Parameters, which are should be changed before first server start are marked wit
 - **global_message_floodguard**
    - Time in miliseconds, needed to send the next message in IC chat in area. It works on all players no matter what.
 - **asset_url**
-   - Web-server adress with with the contents of your client.
+   - Web-server address with with the assets of your client. It is necessary to specify if clients can be connected to the server from webAO or for streaming server music to the client.
 - **automodtrigseconds**
    - Time in miliseconds, which is considered the minimum normal time difference between messages in IC/OOC chat. If player sends messages more often than the specified minimum, the automoderator will start his dirty job.
 - **automodbanduration**
-   - Ban time, received from automoderator.
-- **automodwarnterm=**
-   - Warn time, received from automoderator.
+   - Ban time, received from Automod.
+- **automodwarnterm**
+   - Warn time, received from Automod.
 - **wuso**
    - Defines, whether WUSO is enabled on the server or not.
    
@@ -56,9 +56,9 @@ Parameters, which are should be changed before first server start are marked wit
 - **debug**
    - Defines, will server show debugging messages related to the master server in the console.
 - **ms_ip**
-   - Master-server adress - the server, which is responsible for servers list and some other things. This one is not recommended to change.
+   - Master-server address - the server, which is responsible for servers list and some other things. This one is not recommended to change.
 - **hostname**
-   - Host name for your server. Defined by IP-adress on DNS name.
+   - Host name for your server. Defined by IP-address on DNS name.
    
 ### Dice
 - **max_value**
@@ -202,7 +202,7 @@ You can add various areas in config/areas.ini
    - Defines, enabled in area Chill Mod or not. 
    - Standard value: `false` 
 - **automod**
-   - Defines, enabled in area automoderator or not.
+   - Defines, enabled in area Automod or not.
    - Standard value: `false`
 - **floodguard_active**
    - Defines, enabled in area floodguard or not.
