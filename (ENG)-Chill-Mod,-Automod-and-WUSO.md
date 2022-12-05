@@ -1,4 +1,4 @@
-Some of the changes in kakashi compared to the original program - Chill Mod, automoderator and WUSO.
+Some of the changes in kakashi compared to the original program - Chill Mod, Automod and WUSO.
 
 ### Chill Mod
 Chill Mod - is a special mode in area, which decreases (or opposite, all depends on server settings) amount of characters in one message in IC/OOC chat. Can be useful when creating area for quiet conversations.
