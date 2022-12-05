@@ -7,7 +7,9 @@ After compiling or downloading and unpacking the archive with binary, just run a
 First you need to install Qt5 and Qt5 WebSockets or Qt6 and Qt6 WebSockets for kakashi to work.
 
 For example:
+
 Ubuntu 20.04/Debian 10: `apt-get install qt5-default libqt5websockets5`
+
 Ubuntu 22.04/Debian 11 and higher: `apt-get install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools libqt5websockets5`
 
 Ubuntu 22.04/Debian 11 (Qt6): `apt-get install qt6-base-dev libqt6websockets6`
