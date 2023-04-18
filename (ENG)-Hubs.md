@@ -13,7 +13,7 @@ Shown commands are related with hubs.
 ### /ungm
 **Usage:** `/ungm [uid]`
 <br> **Permission:** `GM`
-<br> Unbecome the GM of the hub/remove the specified client from the GM role.
+<br> Unbecome the GM of the hub/remove the client from the GM role.
 
 ### /hub_hideplayercount
 **Usage:** `/hub_hideplayercount`
@@ -33,27 +33,27 @@ Shown commands are related with hubs.
 ### /hub_spectate
 **Usage:** `/hub_spectate`
 <br> **Permission:** `GM`
-<br> Mute the hub, prohibit uninvited players from writing to IC chat in all areas of the hub.
+<br> Mute the hub, prohibit uninvited clients from writing to IC chat in all areas of the hub.
 
 ### /hub_lock
 **Usage:** `/hub_lock`
 <br> **Permission:** `GM`
-<br> Lock the hub. Only invited players can enter it.
+<br> Lock the hub. Only invited clients can enter it.
 
 ### /hub_unlock
 **Usage:** `/hub_unlock`
 <br> **Permission:** `GM`
-<br> Unlock/unmute hub.
+<br> Unlock/unmute the hub.
 
 ### /hub_invite
 **Usage:** `/hub_invite <id>`
 <br> **Permission:** `GM`
-<br> Invite the specified client in hub.
+<br> Invite the client in the hub.
 
 ### /hub_uninvite
 **Usage:** `/hub_uninvite <id>`
 <br> **Permission:** `GM`
-<br> Uninvite the specified client in hub.
+<br> Uninvite the client from the hub.
 
 ### /hub_protected
 **Usage:** `/hub_protected`
