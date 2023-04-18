@@ -7,12 +7,12 @@ These commands are related to music.
 
 ### /play_once
 **Usage:** `/play_once <file.name URL>`
-<br> **Permissions:** `NONE`
+<br> **Permissions:** `GM`
 <br> Play an audio file once.
 
 ### /play_hub
 **Usage:** `/play_hub <file.name URL>`
-<br> **Permissions:** `NONE`
+<br> **Permissions:** `GM`
 <br> Play an audio file in all areas of the hub.
 
 ### /play_once_hub
