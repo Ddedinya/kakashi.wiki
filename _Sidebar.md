@@ -13,7 +13,7 @@
    * [(ENG) Music](https://github.com/Ddedinya/kakashi/wiki/(ENG)%20Music)
 * [(RUS) Install and running](https://github.com/Ddedinya/kakashi/wiki/(RUS)%20Installation)
 * [(RUS) Configuration](https://github.com/Ddedinya/kakashi/wiki/(RUS)%20Configuration)
-* [(RUS) Chill Mod, Auto Mod and WUSO](https://github.com/Ddedinya/kakashi/wiki/(RUS)-Chill-Mod,-Auto-Mod-and-WUSO)
+* [(RUS) Chill Mod, Auto Mod and WUSO](https://github.com/Ddedinya/kakashi/wiki/(RUS)-Chill-Mod,-Auto-Mod,-and-WUSO)
 * [(RUS) Commands](https://github.com/Ddedinya/kakashi/wiki/(RUS)%20Commands)
    * [(RUS) Authentication](https://github.com/Ddedinya/kakashi/wiki/(RUS)%20Authentication)
    * [(RUS) Areas](https://github.com/Ddedinya/kakashi/wiki/(RUS)%20Areas)
