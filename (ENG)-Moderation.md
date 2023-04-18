@@ -7,7 +7,7 @@ Shown commands are related with moderation on server.
 ### /motd
 **Usage:** `/motd [message]`
 <br> **Permission:** `NONE`
-<br> Get a server MOTD. If user has `MOTD` permission he can redact MOTD with this command.
+<br> Get a server MOTD. If user has `MOTD` permission, they can redact MOTD with this command.
 
 ### /about
 **Usage:** `/about`
@@ -17,12 +17,12 @@ Shown commands are related with moderation on server.
 ### /mods
 **Usage:** `/mods`
 <br> **Permission:** `NONE`
-<br> Get a list about moderators on server.
+<br> Get a list about moderators on the server.
 
 ### /ban
 **Usage:** `/ban <ipid> <duration> <reason>`
 <br> **Permission:** `BAN`
-<br> Ban specific player. Ban is given through IP-address and hardware. The duration of the ban is indicated either by the word `perma`, if a permanent ban is needed, or by the time in the format `YYyWWwDDdHHhMMmSSs`, where YY is years, WW is weeks, DD is days, HH is hours, MM is minutes, SS is seconds. For example, `1h30m` is a ban for an hour and a half.
+<br> Ban the client. Ban is given through IP-address and hardware. The duration of the ban is indicated either by the word `perma`, if a permanent ban is needed, or by the time in the format `YYyWWwDDdHHhMMmSSs`, where YY is years, WW is weeks, DD is days, HH is hours, MM is minutes, SS is seconds. For example, `1h30m` is a ban for an hour and a half.
 
 ### /unban
 **Usage:** `/unban <id>`
@@ -32,37 +32,37 @@ Shown commands are related with moderation on server.
 ### /kick
 **Usage:** `/kick <ipid> <reason>`
 <br> **Permission:** `KICK`
-<br> Kick all players, which are sitting from specific IPID.
+<br> Kick all clientss, which are connected from specific IPID.
 
 ### /mute
 **Usage:** `/mute <uid>`
 <br> **Permission:** `MUTE`
-<br> Mute player in IC chat.
+<br> Mute the client in IC chat.
 
 ### /unmute
 **Usage:** `/unmute <uid>`
 <br> **Permission:** `MUTE`
-<br> Unmute player in IC chat. 
+<br> Unmute the client in IC chat. 
 
 ### /ooc_mute
 <br> **Usage:** `/ooc_mute <uid>`
 <br> **Permission:** `MUTE`
-<br> Mute player in OOC chat.
+<br> Mute the client in OOC chat.
 
 ### /ooc_unmute
 <br> **Usage:** `/ooc_unmute <uid>`
 <br> **Permission:** `MUTE`
-<br> Unmute players in OOC chat.
+<br> Unmute the client in OOC chat.
 
 ### /blockwtce
 <br> **Usage:** `/blockwtce <uid>`
 <br> **Permission:** `MUTE`
-<br> Forbid player to use WTCE buttons.
+<br> Forbid the client to use WTCE buttons.
 
 ### /unblockwtce
 <br> **Usage:** `/unblockwtce <uid>`
 <br> **Permission:** `MUTE`
-<br> Allow player to use WTCE buttons.
+<br> Allow the client to use WTCE buttons.
 
 ### /bans
 **Usage:** `/bans`
@@ -72,12 +72,12 @@ Shown commands are related with moderation on server.
 ### /allowblankposting
 <br> **Usage:** `/allowblankposting`
 <br> **Permission:** `MODCHAT`
-<br> Allow/forbid sending blank messages in area.
+<br> Allow/forbid sending blank messages in the area.
 
 ### /baninfo
 **Usage:** `/baninfo <ban id> OR {ban id|ipid|hdid} {"ban id"|"ipid"|"hdid"}`
 <br> **Permission:** `BAN`
-<br> Get an infortmation about ban via ID, IPID or HDID.
+<br> Get an information about ban via ID, IPID or HDID.
 
 ### /reload
 **Usage:** `/reload`
@@ -87,27 +87,27 @@ Shown commands are related with moderation on server.
 ### /forceimmediate
 <br> **Usage:** `/forceimmediate`
 <br> **Permission:** `CM`
-<br> Allow/forbid "forced" sending of messages in area.
+<br> Allow/forbid "forced" sending of messages in the area.
 
 ### /allowiniswap
 <br> **Usage:** `/allowiniswap`
 <br> **Permission:** `CM`
-<br> Allow/forbid using iniswaps in area. 
+<br> Allow/forbid using iniswaps in the area. 
 
 ### /kickuid
 <br> **Usage:** `/kickuid <uid> <reason>`
 <br> **Permission:** `KICK`
-<br> Kick specific player by UID. If the * symbol is specified instead of the UID, then all players in the room will be kicked. 
+<br> Kick the client by UID. If the * symbol is specified instead of the UID, then all clients in the area will be kicked. 
 
 ### /updateban
-**Usage:** `/updateban <id бана> <field> <updated info>`
+**Usage:** `/updateban <ban id> <field> <updated info>`
 <br> **Permission:** `BAN`
 <br> Update specific ban. In `<field>` you need to enter what needs to be updated - time or reason, `duration` and `reason`, respectively, and in `<updated info>` - new information.
 
 ### /clearcm
 **Usage:** `/clearcm`
 <br> **Permission:** `KICK`
-<br> Remove from all CM in area this status.
+<br> Remove from all CM in the area this status.
 
 ### /ipidinfo
 **Usage:** `/ipidinfo <ipid>`
@@ -122,12 +122,12 @@ Shown commands are related with moderation on server.
 ### /blind
 **Usage:** `/blind <uid>`
 <br> **Permission:** `MUTE`
-<br> "Blinds" specific players, which makes him unable to see any messages in IC/OOC chat. 
+<br> "Blind" the client, make they unable to see any messages in IC/OOC chat. 
 
 ### /unblind
 **Usage:** `/unblind <uid>`
 <br> **Permission:** `MUTE`
-<br> Returns player his access to see messages in IC/OOC chat. 
+<br> Allow the client to see messages in IC/OOC chat. 
 
 ### /sneak_mod
 **Usage:** `/sneak_mod`
@@ -137,12 +137,12 @@ Shown commands are related with moderation on server.
 ### /togglewuso
 **Usage:** `/togglewuso`
 <br> **Permission:** `WUSO`
-<br> Turn on/off WUSO. Changes value of `wuso` in config.ini, be careful!
+<br> Turn on/off WUSO. It changes value of `wuso` in config.ini, be careful!
 
 ### /removewuso
 **Usage:** `/removewuso <uid>`
 <br> **Permission:** `WUSO`
-<br> Remove mute from WUSO from specific player.
+<br> Remove mute from WUSO from the client.
 
 ### /kickphantoms
 **Usage:** `/kickphantoms`
