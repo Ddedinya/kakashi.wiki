@@ -13,7 +13,7 @@ Shown commands are related with casing.
 ### /evidence_mod
 **Usage:** `/evidence_mod <mod>`
 <br> **Permission:** `CM`
-<br> Change evidence mode in area. 
+<br> Change evidence mode in the area. 
 
 ### /currentevimod
 **Usage:** `/currentevimod`
