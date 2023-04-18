@@ -3,17 +3,17 @@ Shown commands are related with roleplay.
 ### /flip
 **Usage:** `/flip`
 <br> **Permission:** `NONE`
-<br> Flips a coin. Result is sent in OOC chat to all players in area.
+<br> Flip a coin. Result is sent in OOC chat to all clients in the area.
 
 ### /roll
 **Usage:** `/roll [faces] [dices]`
 <br> **Permission:** `NONE`
-<br> Rolls a dice. Result are sent in OOC chat to all players in area.
+<br> Roll a dice. Result are sent in OOC chat to all clients in the area.
 
 ### /rollp
 **Usage:** `/rollp [faces] [dices]`
 <br> **Permission:** `NONE`
-<br> Rolls a dice. Result are sent in OOC only to the player who used the command. // Кинуть кубик. Результат отправляется в ООС только игроку, который использовал команду.
+<br> Roll a dice. Result are sent in OOC only to the client who used the command and area's CMs.
 
 ### /timer
 **Usage:** `/timer [<timer>] [<hh>:<mm>:<ss>|start|pause OR stop|hide OR unset]`
@@ -48,4 +48,4 @@ Shown commands are related with roleplay.
 ### /vote
 **Usage:** `/vote [uid]`
 <br> **Permission:** `NONE`
-<br> Start/end forced voting or vote for a "candidate". To start/end voting, you need to use the command without arguments (you need the permission `CM`). To vote for a "candidate", you need to specify his UID.
+<br> Start/end forced voting or vote for a "candidate". To start/end voting, you need to use the command without arguments (you need the permission `CM`). To vote for a "candidate", you need to specify they UID.
