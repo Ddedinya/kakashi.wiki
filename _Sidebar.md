@@ -15,6 +15,7 @@
 * [(RUS) Configuration](https://github.com/Ddedinya/kakashi/wiki/(RUS)%20Configuration)
 * [(RUS) Chill Mod, Auto Mod and WUSO](https://github.com/Ddedinya/kakashi/wiki/(RUS)-Chill-Mod,-Auto-Mod,-and-WUSO)
 * [(RUS) Commands](https://github.com/Ddedinya/kakashi/wiki/(RUS)%20Commands)
+* [(RUS) Testimony bot](https://github.com/Ddedinya/kakashi/wiki/(RUS)-Testimony-bot)
    * [(RUS) Authentication](https://github.com/Ddedinya/kakashi/wiki/(RUS)%20Authentication)
    * [(RUS) Areas](https://github.com/Ddedinya/kakashi/wiki/(RUS)%20Areas)
    * [(RUS) Hubs](https://github.com/Ddedinya/kakashi/wiki/(RUS)%20Hubs)
