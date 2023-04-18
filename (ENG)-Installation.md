@@ -1,10 +1,10 @@
-To install kakashi you can download binary [from there](https://github.com/Ddedinya/kakashi/releases), or compile kakashi yourself using the instructions in [readme](https://github.com/Ddedinya/kakashi/blob/master/README.md).
+To install kakashi, you can download binary [from there](https://github.com/Ddedinya/kakashi/releases) or compile kakashi yourself using the instructions in [readme](https://github.com/Ddedinya/kakashi/blob/master/README.md).
 
 ### Launch on Windows
 After compiling or downloading and unpacking the archive with binary, just run akashi.exe.
 
 ### Launch on Linux
-First you need to install Qt5 and Qt5 WebSockets or Qt6 and Qt6 WebSockets for kakashi to work.
+First, you need to install Qt5 and Qt5 WebSockets or Qt6 and Qt6 WebSockets for kakashi to work.
 
 For example:
 
