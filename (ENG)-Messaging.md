@@ -8,22 +8,22 @@ Shown commands are related somehow to messages.
 ### /forcepos 
 **Usage:** `/forcepos <position> <uid>`
 <br> **Permission:** `CM`
-<br> Forcibly move the player to the specified position. If you specify *, then all players will be moved. 
+<br> Forcibly move the clients to the specified position. If you specify *, then all clients in the area will be moved. 
 
 ### /switch
 **Usage:** `/switch <char id>`
 <br> **Permission:** `NONE`
-<br> Change character.
+<br> Change a character.
 
 ### /randomchar
 **Usage:** `/randomchar`
 <br> **Permission:** `NONE`
-<br> Change character to random.
+<br> Change a character to random.
 
 ### /g
 **Usage:** `/g <message>`
 <br> **Permission:** `NONE`
-<br> Send global message in OOC chat.
+<br> Send a global message in OOC chat.
 
 ### /toggleglobal
 **Usage:** `/toggleglobal`
@@ -33,47 +33,47 @@ Shown commands are related somehow to messages.
 ### /pm
 **Usage:** `/pm <uid> <message>`
 <br> **Permission:** `NONE`
-<br> Send private message specified player.
+<br> Send a private message to the client.
 
 ### /need
 **Usage:** `/need <message>`
 <br> **Permission:** `NONE`
-<br> Send global message about that you need something. For example, players for casing.
+<br> Send a global message about that you need something. For example, players for casing.
 
 ### /m
 **Usage:** `/m <message>`
 <br> **Permission:** `MODCHAT`
-<br> Send message in secret chat, available only for moderators.
+<br> Send message in the secret chat, available only for moderators.
 
 ### /gimp
 **Usage:** `/gimp <uid>`
 <br> **Permission:** `MUTE`
-<br> Start replacing the specified player's messages with random ones. Random messages can be configured in config/text/gimp.txt
+<br> Start replacing the client's messages with random ones. Random messages can be configured in config/text/gimp.txt
 
 ### /ungimp
 **Usage:** `/ungimp <uid>`
 <br> **Permission:** `MUTE`
-<br> Stop replacing the specified player's messages with random ones.
+<br> Stop replacing the client's messages with random ones.
 
 ### /disemvowel
 **Usage:** `/disemvowel <uid>`
 <br> **Permission:** `MUTE`
-<br> Start deleting all vowels from the messages of the specified player.
+<br> Start deleting all vowels from the messages of the client.
 
 ### /undisemvowel
 **Usage:** `/undisemvowel <uid>`
 <br> **Permission:** `MUTE`
-<br> Stop deleting all vowels from the messages of the specified player.
+<br> Stop deleting all vowels from the messages of the client.
 
 ### /shake
 **Usage:** `/shake <uid>`
 <br> **Permission:** `MUTE`
-<br> Start moving the words in the messages of the specified player in places.
+<br> Start moving the words in the messages of the client randomly.
 
 ### /unshake
 **Usage:** `/unshake <uid>`
 <br> **Permission:** `MUTE`
-<br> Stop moving the words in the messages of the specified player in places.
+<br> Stop moving the words in the messages of the client randomly.
 
 ### /afk
 **Usage:** `/afk`
@@ -93,12 +93,12 @@ Shown commands are related somehow to messages.
 ### /charcurse
 **Usage:** `/charcurse <uid> [char1,char2,...]`
 <br> **Permission:** `MUTE`
-<br> Allow specified player choose only certain characters. If characters are not mentioned, then player can't change character.
+<br> Allow the client choose only certain characters. If characters are not mentioned, then player can't change character.
 
 ### /uncharcurse
 **Usage:** `/uncharcurse <uid>`
 <br> **Permission:** `MUTE`
-<br> Allow the specified player to select all characters.
+<br> Allow the client to select all characters.
 
 ### /firstperson
 **Usage:** `/firstperson`
@@ -108,7 +108,7 @@ Shown commands are related somehow to messages.
 ### /sneak
 **Usage:** `/sneak`
 <br> **Permission:** `NONE`
-<br> Turn on/off sending messages, when you move around the rooms or disconnect from the server.
+<br> Turn on/off sending messages, when you move around the areas or disconnect from the server.
 
 ### /g_hub
 **Usage:** `/g_hub <message>`
