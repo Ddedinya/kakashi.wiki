@@ -41,12 +41,14 @@ Parameters, which are should be changed before start a server are marked with тн
    - Time in miliseconds, needed to send the next message in IC chat in area. It works on all players no matter what.
 - **asset_url**
    - Web-server address with with the assets of your client. It is necessary to specify if clients can be connected to the server from webAO or for streaming server music to the client.
-- **automodtrigseconds**
-   - Time in miliseconds, which is considered the minimum normal time difference between messages in IC/OOC chat. If player sends messages more often than the specified minimum, the automoderator will start his dirty job.
+- **automodtrig**
+   - Time in miliseconds, which is considered the minimum normal time difference between messages in IC chat. If player sends messages more often than the specified minimum, the Auto Mod will start its dirty job.
+- **automodooctrig**
+   - Time in miliseconds, which is considered the minimum normal time difference between messages in IC chat. If player sends messages more often than the specified minimum, the Auto Mod will start its dirty job.
 - **automodbanduration**
-   - Ban time, received from Automod.
+   - Ban time, received from Auto Mod.
 - **automodwarnterm**
-   - Warn time, received from Automod.
+   - Warn time, received from Auto Mod.
 - **wuso**
    - Defines, whether WUSO is enabled on the server or not.
    
@@ -145,6 +147,7 @@ taketaked
 ipidinfo
 gm
 savearea
+reload
 super
 ```
 
