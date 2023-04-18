@@ -23,6 +23,6 @@ In kakashi there are commands, which are used in OOC chat. Commands are working 
 * CONFRELOAD
 * SUPER
 
-All players have `NONE` permission. If there are simple authentication then the moderators gain 'SUPER' permission, which allows them to use any command. If advanced authentication used, such rights have root user, through which other users are created and assigned roles with certain rights. For example, a user with a role that only has the right to `KICK` can kick players, but cannot ban, because he does not have `BAN` rights. 
+All clients have `NONE` permission. If there are simple authentication then the moderators gain 'SUPER' permission, which allows them to use any command. If advanced authentication used, such rights have `root` user, through which other users are created and assigned roles with certain rights. For example, a user with a role that only has the right to `KICK` can kick clients, but cannot ban, because they don't have `BAN` right.
 
 To get acquainted with the commands and the rights for them, go to the subcategories that are located below the list of wiki pages.
