@@ -15,8 +15,7 @@ In kakashi there are commands, which are used in OOC chat. Commands are working 
 * IGNORE_BGLIST
 * SEND_NOTICE
 * WUSO
-* SNEAK
-* TAKETAKED
+* TAKETAKEN
 * IPIDINFO
 * GM
 * SAVEAREA
