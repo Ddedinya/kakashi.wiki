@@ -114,10 +114,10 @@ Shown commands are related with moderation on server.
 <br> **Permission:** `IPIDINFO`
 <br> Get an information about IPID.
 
-### /taketaked
-**Usage:** `/taketaked`
-<br> **Permission:** `TAKETAKED`
-<br> Allow/forbid for yourself to take taked characters.
+### /taketaken
+**Usage:** `/taketaken`
+<br> **Permission:** `TAKETAKEN`
+<br> Allow/forbid for yourself to take taken characters.
 
 ### /blind
 **Usage:** `/blind <uid>`
@@ -128,11 +128,6 @@ Shown commands are related with moderation on server.
 **Usage:** `/unblind <uid>`
 <br> **Permission:** `MUTE`
 <br> Allow the client to see messages in IC/OOC chat. 
-
-### /sneak_mod
-**Usage:** `/sneak_mod`
-<br> **Permission:** `SNEAK`
-<br> Hide/show your moderator status.
 
 ### /togglewuso
 **Usage:** `/togglewuso`
