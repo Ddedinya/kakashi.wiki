@@ -48,4 +48,19 @@ Shown commands are related with roleplay.
 ### /vote
 **Usage:** `/vote [uid]`
 <br> **Permission:** `NONE`
-<br> Start/end forced voting or vote for a "candidate". To start/end voting, you need to use the command without arguments (you need the permission `CM`). To vote for a "candidate", you need to specify they UID.
+<br> Start/end forced voting or vote for a "candidate". To start/end voting, you need to use the command without arguments (you need the permission `CM`). To vote for a "candidate", you need to specify their UID.
+
+### /scoreboard
+**Usage:** `/scoreboard`
+<br> **Permission:** `CM`
+<br> Get a list of scores for invited clients in the area.
+
+### /givescore
+**Usage:** `/givescore [uid] (score count)`
+<br> **Permission:** `CM`
+<br> Add score(-s) to the client.
+
+### /takescore
+**Usage:** `/takescore [uid] (score count)`
+<br> **Permission:** `CM`
+<br> Take away score(-s) to the client.
