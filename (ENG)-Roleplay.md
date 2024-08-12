@@ -56,11 +56,11 @@ Shown commands are related with roleplay.
 <br> Get a list of scores for invited clients in the area.
 
 ### /givescore
-**Usage:** `/givescore [uid] (score count)`
+**Usage:** `/givescore [uid] <score count>`
 <br> **Permission:** `CM`
 <br> Add score(-s) to the client.
 
 ### /takescore
-**Usage:** `/takescore [uid] (score count)`
+**Usage:** `/takescore [uid] <score count>`
 <br> **Permission:** `CM`
 <br> Take away score(-s) to the client.
