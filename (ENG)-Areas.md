@@ -168,3 +168,8 @@ Shown commands are related to areas management.
 **Usage:** `/togglestatus`
 <br> **Permission:** `CM`
 <br>  Allow/deny change status in current area.
+
+### /toggleautocap
+**Usage:** `/toggleautocap`
+<br> **Permission:** `CM`
+<br>  Toggle whether all messages will start with a capital letter and end with a period automatically or not in the area.
