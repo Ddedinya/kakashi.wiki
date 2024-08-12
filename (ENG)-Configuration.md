@@ -51,6 +51,8 @@ Parameters, which are should be changed before start a server are marked with тн
    - Warn time, received from Auto Mod.
 - **wuso**
    - Defines, whether WUSO is enabled on the server or not.
+- **ytdlp**
+   - Defines, whether yt-dlp is used on the server for YT links or not.
    
 ### Advertiser
 - **advertise**
